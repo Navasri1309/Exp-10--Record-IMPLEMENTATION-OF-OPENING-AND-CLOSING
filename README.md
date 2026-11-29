@@ -23,17 +23,17 @@ To write a Python program using OpenCV to perform morphological Opening and Clos
 
 ### Step 5: Morphological Opening
 
-*Apply the Opening operation using cv2.morphologyEx().
-*Opening consists of Erosion followed by Dilation.
-*Remove small foreground noises while preserving larger objects.
-*Display the opened image.
+* Apply the Opening operation using cv2.morphologyEx().
+* Opening consists of Erosion followed by Dilation.
+* Remove small foreground noises while preserving larger objects.
+* Display the opened image.
 
 ### Step 6: Morphological Closing
 
-*Apply the Closing operation using cv2.morphologyEx().
-*Closing consists of Dilation followed by Erosion.
-*Fill small holes and gaps within foreground objects.
-*Display the closed image.
+* Apply the Closing operation using cv2.morphologyEx().
+* Closing consists of Dilation followed by Erosion.
+* Fill small holes and gaps within foreground objects.
+* Display the closed image.
 
 ## Program :
 
